@@ -1,13 +1,21 @@
-# LifeLens — Conversational Life Decision Advisor
+# LifeLens
 
-> **Structuring complex choices so that the human decision remains fully informed.**
+LifeLens helps students and early-career professionals think through graduate school, job offers, and startup decisions. This is my fork of [our team’s hackathon project](https://github.com/adityapathak-dev/LIfeLens). I led frontend integration. I built the React intake forms and progress indicators and connected the interface to the team’s Express API.
 
-**LifeLens** (formerly *Second Brain*) is a conversational decision-reasoning advisor built for students and early professionals weighing major life paths. Instead of immediately dumping simplistic pros and cons, LifeLens guides users through an interactive, multi-turn exploration of critical details (prestige, financial runway, lifestyle preferences, post-grad visa regulations) before synthesising a structured **Dossier/Analysis** inline and connecting them with professional counselors.
+## Try the Job Offer form
 
-It offers dedicated paths for three major decision categories:
-*   🎓 **Graduate School** (University shortlists, degree goals, financial runway)
-*   💼 **Job Offer** (Role evaluations, compensation packaging, skills matching)
-*   🚀 **Startup** (Idea viability checks, sector analysis, risk tolerance)
+With Node.js and npm installed, you can run the frontend without an account or model key. Tested with Node 20.11.0.
+
+```bash
+git clone --depth 1 https://github.com/hub-mayank/LIfeLens.git
+cd LIfeLens/frontend
+npm ci
+npm run dev -- --host 127.0.0.1 --port 5173 --strictPort
+```
+
+Open http://127.0.0.1:5173, choose **Job Offer**, and enter **Frontend intern** in **Role / Job Title**. The count changes from **0/11** to **1/11**. Clear the field and it returns to **0/11**.
+
+[Read the form](frontend/src/ContextIntake.jsx) · [Trace the API client](frontend/src/api.js) · [Inspect the Express chat route](backend/src/chatRoute.js)
 
 ### Team & my contribution
 
